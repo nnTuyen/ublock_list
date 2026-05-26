@@ -1,0 +1,182 @@
+! YouTube 4 Videos Per Row Fix (Home and Channel Pages) 
+youtube.com##ytd-rich-grid-row:style(display:contents !important;)
+youtube.com###contents.ytd-rich-grid-row:style(display:contents !important;)
+youtube.com##ytd-rich-grid-renderer:style(--ytd-rich-grid-items-per-row: 4 !important;)
+! YouTube 5 Videos Per Row Fix (Channel Page margin fix)
+youtube.com##ytd-rich-item-renderer:style(margin-right: calc(var(--ytd-rich-grid-item-margin)/2) !important; margin-left: calc(var(--ytd-rich-grid-item-margin)/2) !important;)
+! YouTube 5 Videos Per Row Fix (Font Size fix)
+youtube.com###video-title.ytd-rich-grid-media:style(font-size: 1.4rem !important; line-height: 2rem !important;)
+youtube.com###metadata-line.ytd-video-meta-block:style(font-size: 1.2rem !important; line-height: 1.8rem !important;)
+youtube.com###video-title.ytd-rich-grid-slim-media:style(font-size: 1.4rem !important; line-height: 2rem !important;)
+! tắt tóm tắt trong chat
+www.youtube.com###visible-banners > .yt-live-chat-banner-manager.style-scope
+! Block-Youtube-End-Cards
+www.youtube.com##.ytp-ce-element
+! Block 1080p Premium 
+youtube.com##.ytp-quality-menu .ytp-menuitem:has(.ytp-premium-label)
+! Youtube end card
+youtube.com##.html5-video-player.ended-mode .ytp-fullscreen-grid
+youtube.com##.html5-video-player.ended-mode.ytp-autonav-endscreen-cancelled-state .html5-endscreen:style( display: block !important; )
+youtube.com##.html5-video-player.ytp-fullscreen.ended-mode.ytp-autonav-endscreen-cancelled-state .html5-endscreen:style( top: 48px !important; )
+! Youtube - player's "plain" popup menu
+www.youtube.com##.ytp-popup-content .ytp-menuitem:not(.ytp-menuitem-with-footer):style( height: 35px !important; )
+! Block Thanks và các button under YouTube videos
+www.youtube.com##yt-button-view-model:has([aria-label="Thanks"])
+www.youtube.com##yt-button-view-model:has([aria-label="Tải xuống thiết bị di động"])
+
+! Aug 31, 2025 https://hhtq.xyz
+/hhninja/##.closecf
+/hhninja/###clearads
+
+! Chặn các thành phần trên mọi tên miền animevietsub (không quan trọng đuôi .vn, .now, .vip...)
+animevietsub.*###hide_catfix
+animevietsub.*##.widget-area
+animevietsub.*###mv-keywords
+animevietsub.*##.ads-textlink
+animevietsub.*##.Footer > p
+animevietsub.*##h4
+animevietsub.*##.Copy
+animevietsub.*##div.WebDescription:nth-of-type(3)
+animevietsub.*##div.WebDescription:nth-of-type(2)
+animevietsub.*##.announcement
+animevietsub.*##.modern-anime-container
+animevietsub.*##main > .watch-notice
+animevietsub.*##div.Wdgt:nth-of-type(7)
+animevietsub.*###new-home
+animevietsub.*###invideo_wrapper
+
+! 1 thg 9, 2025 http://localhost:3030
+localhost##.collapsed.video-rendering-section
+localhost##.collapsed.background-generator-container
+localhost##.narration-section
+localhost##.expanded.music-generator-section
+localhost##.video-player
+!localhost##.video-preview-header
+localhost##.translation-section
+!localhost##.controls-timeline-container
+!localhost##.lyrics-container-wrapper
+localhost##.auto-generate.generate-btn
+
+! 31 thg 8, 2025 https://www.iyf.tv
+||pptstatic.iyf.tv/upload/video/202508011431473105508.jpg$image
+www.iyf.tv##.ng-star-inserted.block-mt.d-block.dabf
+www.iyf.tv##div.ng-star-inserted.bl:nth-of-type(1)
+www.iyf.tv##div.ng-star-inserted.bl:nth-of-type(3)
+
+! 31 thg 8, 2025 https://www.dailymotion.com
+www.dailymotion.com##.WatchingDiscovery__adSection___eLtfR
+
+! 3 thg 9, 2025 https://mifirm.net
+mifirm.net###block-mess
+mifirm.net##.bnud.holder
+
+! 9 thg 9, 2025 https://oneclick-subtitles-generator.vercel.app
+osgv.vercel.app##.narration-section
+osgv.vercel.app##.collapsed.video-rendering-section
+osgv.vercel.app##.collapsed.background-generator-container
+osgv.vercel.app##.collapsed.music-generator-section
+osgv.vercel.app##.expanded.music-generator-section
+
+! Tắt CSS cho nhanh, nhẹ
+!*##*:style(box-shadow:unset!important;text-shadow:unset!important;text-transform:unset!important;animation-iteration-count:1!important;scroll-behavior:unset!important;moz-animation-iteration-count:1!important;webkit-animation-iteration-count:1!important;backdrop-filter:unset!important;filter:unset!important;animation-timing-function:step-start!important;transition-timing-function:step-start!important;filter:none!important;text-rendering:none!important;clip-path:unset!important)
+
+*##*:style(box-shadow:unset!important;text-shadow:unset!important;backdrop-filter:unset!important;filter:none!important;clip-path:unset!important;scroll-behavior:auto!important;text-rendering:optimizeSpeed!important;will-change:auto!important;background-attachment:scroll!important;mix-blend-mode:normal!important;animation-duration:0.001ms!important;animation-delay:-1ms!important;animation-iteration-count:1!important;animation-timing-function:step-start!important;transition-duration:0.001ms!important;transition-delay:0s!important;transition-timing-function:step-start!important)
+
+! 5 thg 10, 2025 https://www.deepl.com
+www.deepl.com##.overflow-hidden.mb-0.bg-redesign-jade-green-400.homeExperience-module--aiLabsBanner--4fb41
+www.deepl.com##.overflow-hidden.mb-0.bg-redesign-sapphire-blue-300.homeExperience-module--customerStories--5e9a8
+www.deepl.com##.homeExperience-module--logoCloud--e3778.overflow-hidden.mb-0.bg-white > div > div
+www.deepl.com##.Page-module--scalableTranslator--bb848.bg-white.relative > .\[\.is-home_\&\]\:hidden
+www.deepl.com##footer
+www.deepl.com##.SidePanel
+
+! 27 thg 10, 2025 https://m103.kotbc2.com
+! Chặn các thành phần trên mọi subdomain của kotbc2.com (m116, m127, m999...)
+kotbc2.com##.w-box
+kotbc2.com###submission > ul
+kotbc2.com###submission
+kotbc2.com##.npside
+##[href="http://mkty946.vip"]
+##[href="https://xn--o80b97d8wf.xn--3e0b707e/"]
+##[href="https://pic.ai-maker.xyz/apk/SpicyAI_V1.0_1.apk"]
+
+! Chặn mọi link có chứa "torrentqq" và thư mục "/ads/"
+##[href*="torrentqq"][href*="/ads/"]
+
+! Chặn redirect/trick "click → mở trang khác"
+||goplay.ml^$popup
+||goplay.ml^$allpopup
+goplay.ml##+js(aopr, window.open)
+goplay.ml##+js(aopr, open)
+
+! 2 thg 2, 2026 https://theboda4.com
+##[href="http://utt131.com/"]
+##[href="http://utt131.com/"]
+##[href="https://t.me/thebodatv"]
+##[href="https://야옹이.com/"]
+##[href="https://뱃마트.com/"]
+##[href="https://벳지피티.com/"]
+##[href="https://옐로우벳.net/"]
+##[href="https://이태리접속.com/"]
+##[href="https://꿀벌.net/"]
+##[href="https://애그애그.com/"]
+##[href="https://옐로우벳.net/"]
+##[href="https://피그벳.com/"]
+##[href="https://크크벳접속.com/"]
+##[href="https://대빵.com/"]
+##[href="https://레볼루션접속.com/"]
+##[href="https://manhwabang.org/"]
+##[href="https://aibet-1.com/main"]
+##[href="http://est-999.com/@Qic64"]
+##[href="https://xn--qh3bl9v.com/"]
+##[href="https://t.me/MVking114"]
+##div.banner_m.text-center > [href]
+
+! 12 thg 2, 2026 https://beetv.foo
+beetv.foo##.code-block-35.code-block
+beetv.foo##.code-block-36.code-block
+beetv.foo##.code-block-20.code-block
+beetv.foo##.code-block-21.code-block
+beetv.foo##.code-block-55.code-block
+beetv.foo##.code-block-56.code-block
+
+! 9 thg 3, 2026 https://tvroom.cc
+||img.imgdd.com^$image
+
+##[href="https://cbn591.com"]
+##[href="https://953dws.com"]
+##[href="http://acr714.com"]
+
+! 4 thg 5, 2026 https://cdn-embed.onplay.live
+cdn-embed.onplay.live###template-onlive
+
+! 13 thg 5, 2026 https://rophim9.io
+rophim9.io##.show.modal.sspp-modal.d-modal.v-modal.fade
+rophim9.io##.is-image.jsx-206f465501afa598 > .jsx-206f465501afa598 > .jsx-206f465501afa598
+rophim9.io##.bg-danger.btn-close.jsx-c0d1771f00134e1e
+rophim9.io##.is-square-400.sspp-area.jsx-206f465501afa598 > .display-single.jsx-206f465501afa598 > .close-it.jsx-206f465501afa598
+rophim9.io##.is-floating.is-wide.sspp-area.jsx-206f465501afa598 > .display-single.jsx-206f465501afa598 > .close-it.jsx-206f465501afa598 > svg
+rophim9.io##.is-floating.is-wide.sspp-area.jsx-206f465501afa598 > .display-single.jsx-206f465501afa598 > .close-it.jsx-206f465501afa598
+rophim9.io##.mt-3.topics-grid.topics-list
+
+! 14 thg 5, 2026 https://api.rophim9.io
+api.rophim9.io##.player-overlay-banners
+
+! 21 thg 5, 2026 https://www.facebook.com
+www.facebook.com##.x1diwwjn.xod5an3.xbmvrgn.x14vqqas.x17j7krd.xbjwnau.x1mg3h75.x7vuprf.x1a5l9x9.x6nl9eh.x18l40ae
+
+! Chặn popup script
+rophim1.vip##+js(no-window-open-if, .*)
+
+! Xóa target=_blank
+rophim1.vip##+js(ra, target, a[target])
+
+! Chặn click mở tab từ inline onclick
+rophim1.vip##+js(acis, onclick)
+
+! Chặn tab mở từ mousedown
+rophim1.vip##+js(aeld, mousedown)
+
+! Chặn tab mở từ mouseup
+rophim1.vip##+js(aeld, mouseup)
+
