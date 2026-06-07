@@ -27,6 +27,7 @@ www.youtube.com##yt-button-view-model:has([aria-label="Tải xuống thiết b�
 ! Aug 31, 2025 https://hhtq.xyz
 /hhninja/##.closecf
 /hhninja/###clearads
+##[href="https://6789.vnvnvn.online/seono27"]
 
 ! Chặn các thành phần trên mọi tên miền animevietsub (không quan trọng đuôi .vn, .now, .vip...)
 animevietsub.*###hide_catfix
@@ -158,25 +159,24 @@ rophim9.io##.is-square-400.sspp-area.jsx-206f465501afa598 > .display-single.jsx-
 rophim9.io##.is-floating.is-wide.sspp-area.jsx-206f465501afa598 > .display-single.jsx-206f465501afa598 > .close-it.jsx-206f465501afa598 > svg
 rophim9.io##.is-floating.is-wide.sspp-area.jsx-206f465501afa598 > .display-single.jsx-206f465501afa598 > .close-it.jsx-206f465501afa598
 rophim9.io##.mt-3.topics-grid.topics-list
-
-! 14 thg 5, 2026 https://api.rophim9.io
 api.rophim9.io##.player-overlay-banners
 
 ! 21 thg 5, 2026 https://www.facebook.com
 www.facebook.com##.x1diwwjn.xod5an3.xbmvrgn.x14vqqas.x17j7krd.xbjwnau.x1mg3h75.x7vuprf.x1a5l9x9.x6nl9eh.x18l40ae
 
+! 7 thg 6, 2026 https://mamphim.site
+mamphim.site##.layout-3.adscatfish-container
+
+! 7 thg 6, 2026 https://rophim1.vip
+##[href="https://colatv99.live"]
+rophim1.vip##.close-it
 ! Chặn popup script
 rophim1.vip##+js(no-window-open-if, .*)
-
 ! Xóa target=_blank
 rophim1.vip##+js(ra, target, a[target])
-
 ! Chặn click mở tab từ inline onclick
 rophim1.vip##+js(acis, onclick)
-
 ! Chặn tab mở từ mousedown
 rophim1.vip##+js(aeld, mousedown)
-
 ! Chặn tab mở từ mouseup
 rophim1.vip##+js(aeld, mouseup)
-
